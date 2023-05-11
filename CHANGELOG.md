@@ -4,3 +4,4 @@
 - 2023-05-10: add opensea metadata fields
 - 2023-05-10: update README with setup instructions
 - 2023-05-11: improve error handling in deploy script
+- 2023-05-11: update contract compiler
