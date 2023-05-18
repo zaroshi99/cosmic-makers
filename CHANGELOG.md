@@ -7,3 +7,4 @@
 - 2023-05-11: update contract compiler
 - 2023-05-15: fix mint logic edge case
 - 2023-05-17: style landing page
+- 2023-05-18: refactor contract for gas efficiency
