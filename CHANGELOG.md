@@ -11,3 +11,4 @@
 - 2023-05-19: style landing page
 - 2023-05-19: add opensea metadata fields
 - 2023-05-22: add CI workflow
+- 2023-05-22: tweak gas limits in config
