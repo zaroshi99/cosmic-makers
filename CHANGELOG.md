@@ -13,3 +13,4 @@
 - 2023-05-22: add CI workflow
 - 2023-05-22: tweak gas limits in config
 - 2023-05-25: update license headers
+- 2023-05-27: tweak gas limits in config
