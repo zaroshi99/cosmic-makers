@@ -15,3 +15,4 @@
 - 2023-05-25: update license headers
 - 2023-05-27: tweak gas limits in config
 - 2023-05-29: add initial project scaffold
+- 2023-06-02: configure hardhat network
