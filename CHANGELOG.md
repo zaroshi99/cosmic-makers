@@ -18,3 +18,4 @@
 - 2023-06-02: configure hardhat network
 - 2023-06-10: fix nonce handling in mint
 - 2023-06-10: tweak gas limits in config
+- 2023-06-12: add tests for the allowlist
