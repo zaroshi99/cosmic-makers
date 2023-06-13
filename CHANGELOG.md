@@ -21,3 +21,4 @@
 - 2023-06-12: add tests for the allowlist
 - 2023-06-13: update license headers
 - 2023-06-13: clean up unused imports
+- 2023-06-13: style landing page
