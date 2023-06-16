@@ -23,3 +23,4 @@
 - 2023-06-13: clean up unused imports
 - 2023-06-13: style landing page
 - 2023-06-16: optimize tokenURI loop
+- 2023-06-16: update contract compiler
