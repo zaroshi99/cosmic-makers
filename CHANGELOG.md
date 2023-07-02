@@ -26,3 +26,4 @@
 - 2023-06-16: update contract compiler
 - 2023-07-02: add opensea metadata fields
 - 2023-07-02: improve error handling in deploy script
+- 2023-07-02: fix mint logic edge case
