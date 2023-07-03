@@ -27,3 +27,4 @@
 - 2023-07-02: add opensea metadata fields
 - 2023-07-02: improve error handling in deploy script
 - 2023-07-02: fix mint logic edge case
+- 2023-07-03: add frontend skeleton
