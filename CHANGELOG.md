@@ -29,3 +29,4 @@
 - 2023-07-02: fix mint logic edge case
 - 2023-07-03: add frontend skeleton
 - 2023-07-05: refactor contract for gas efficiency
+- 2023-07-05: wire up wallet connect
