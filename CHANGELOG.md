@@ -30,3 +30,4 @@
 - 2023-07-03: add frontend skeleton
 - 2023-07-05: refactor contract for gas efficiency
 - 2023-07-05: wire up wallet connect
+- 2023-07-07: optimize tokenURI loop
