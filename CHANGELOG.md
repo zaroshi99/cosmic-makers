@@ -34,3 +34,4 @@
 - 2023-07-18: refactor contract for gas efficiency
 - 2023-07-20: tweak gas limits in config
 - 2023-07-29: tweak gas limits in config
+- 2023-08-02: add .env.example
