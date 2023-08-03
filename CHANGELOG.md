@@ -36,3 +36,4 @@
 - 2023-07-29: tweak gas limits in config
 - 2023-08-02: add .env.example
 - 2023-08-02: tweak gas limits in config
+- 2023-08-03: add initial project scaffold
