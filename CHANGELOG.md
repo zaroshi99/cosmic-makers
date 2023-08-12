@@ -38,3 +38,4 @@
 - 2023-08-02: tweak gas limits in config
 - 2023-08-03: add initial project scaffold
 - 2023-08-03: add batch mint support
+- 2023-08-12: bump dependency versions
