@@ -39,3 +39,4 @@
 - 2023-08-03: add initial project scaffold
 - 2023-08-03: add batch mint support
 - 2023-08-12: bump dependency versions
+- 2023-08-12: update README with setup instructions
