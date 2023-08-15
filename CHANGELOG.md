@@ -41,3 +41,4 @@
 - 2023-08-12: bump dependency versions
 - 2023-08-12: update README with setup instructions
 - 2023-08-14: tweak gas limits in config
+- 2023-08-15: improve error handling in deploy script
