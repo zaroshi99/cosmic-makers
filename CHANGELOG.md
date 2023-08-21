@@ -43,3 +43,4 @@
 - 2023-08-14: tweak gas limits in config
 - 2023-08-15: improve error handling in deploy script
 - 2023-08-17: add security notes
+- 2023-08-21: fix mint logic edge case
