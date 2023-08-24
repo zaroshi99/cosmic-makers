@@ -44,3 +44,4 @@
 - 2023-08-15: improve error handling in deploy script
 - 2023-08-17: add security notes
 - 2023-08-21: fix mint logic edge case
+- 2023-08-24: add .env.example
