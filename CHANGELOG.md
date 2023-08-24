@@ -45,3 +45,4 @@
 - 2023-08-17: add security notes
 - 2023-08-21: fix mint logic edge case
 - 2023-08-24: add .env.example
+- 2023-08-24: add metadata generation script
