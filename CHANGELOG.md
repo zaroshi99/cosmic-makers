@@ -48,3 +48,4 @@
 - 2023-08-24: add metadata generation script
 - 2023-08-25: optimize tokenURI loop
 - 2023-08-30: add security notes
+- 2023-08-30: wire up wallet connect
