@@ -50,3 +50,4 @@
 - 2023-08-30: add security notes
 - 2023-08-30: wire up wallet connect
 - 2023-08-30: style landing page
+- 2023-08-31: add .env.example
