@@ -51,3 +51,4 @@
 - 2023-08-30: wire up wallet connect
 - 2023-08-30: style landing page
 - 2023-08-31: add .env.example
+- 2023-09-01: add initial project scaffold
