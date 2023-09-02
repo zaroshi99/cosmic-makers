@@ -54,3 +54,4 @@
 - 2023-09-01: add initial project scaffold
 - 2023-09-02: add pinata upload helper
 - 2023-09-02: configure hardhat network
+- 2023-09-02: wire up wallet connect
