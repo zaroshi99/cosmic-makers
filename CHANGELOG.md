@@ -55,3 +55,4 @@
 - 2023-09-02: add pinata upload helper
 - 2023-09-02: configure hardhat network
 - 2023-09-02: wire up wallet connect
+- 2023-09-08: add whitelist merkle verification
