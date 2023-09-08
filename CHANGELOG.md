@@ -56,3 +56,4 @@
 - 2023-09-02: configure hardhat network
 - 2023-09-02: wire up wallet connect
 - 2023-09-08: add whitelist merkle verification
+- 2023-09-08: add opensea metadata fields
