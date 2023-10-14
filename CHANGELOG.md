@@ -59,3 +59,4 @@
 - 2023-09-08: add opensea metadata fields
 - 2023-10-14: add collection config
 - 2023-10-14: add events for tracking
+- 2023-10-14: add opensea metadata fields
